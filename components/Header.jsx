@@ -1,5 +1,6 @@
 import React from "react";
 import { Link, NavLink } from "react-router-dom";
+import imageUrl from "/assets/images/avatar-icon.png";
 
 function Header() {
   return (
@@ -23,6 +24,9 @@ function Header() {
           className={({ isActive }) => (isActive ? "active-link" : "")}>
           Vans
         </NavLink>
+        <Link className="login-link" to="login">
+          <img src={imageUrl} alt="login-icon" className="login-icon" />
+        </Link>
       </nav>
     </header>
   );
